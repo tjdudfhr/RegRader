@@ -1,51 +1,52 @@
 {
   "year": 2026,
-  "totalCount": 474,
-  "generatedAt": "2026-11-28T21:49:46.853707+00:00",
-  "asOf": "2026-11-29",
+  "totalCount": 498,
+  "generatedAt": "2026-12-07T10:11:12.136189+00:00",
+  "asOf": "2026-12-07",
   "stats": {
     "quarter": {
       "Q1": 175,
       "Q2": 99,
       "Q3": 109,
-      "Q4": 91
+      "Q4": 115
     },
     "categories": {
-      "인사노무": 55,
-      "재무회계": 102,
-      "환경": 151,
-      "안전": 92,
-      "공정거래": 25,
-      "정보보호": 36,
+      "인사노무": 59,
+      "재무회계": 105,
+      "환경": 153,
+      "안전": 103,
+      "공정거래": 27,
+      "정보보호": 38,
       "지배구조": 9,
       "지식재산권": 4
     },
     "amendmentType": {
-      "일부개정": 275,
-      "타법개정": 199
+      "일부개정": 281,
+      "타법개정": 216,
+      "타법폐지": 1
     },
     "status": {
-      "현행": 457,
-      "시행예정": 17
+      "현행": 478,
+      "시행예정": 20
     },
-    "distinctBaseHit": 183,
+    "distinctBaseHit": 188,
     "baseLaws": 254
   },
   "integrity": {
-    "checkedAt": "2026-11-28T21:49:46.853728+00:00",
-    "asOf": "2026-11-29",
+    "checkedAt": "2026-12-07T10:11:12.136205+00:00",
+    "asOf": "2026-12-07",
     "rule": "unique key = title+effectiveDate+amendmentType; match = compact(name)",
-    "uniqueEvents": 474,
-    "uniqueTitles": 183,
-    "titlesWithMultipleEvents": 112,
-    "titlesWithBothInForceAndUpcoming": 11,
+    "uniqueEvents": 498,
+    "uniqueTitles": 188,
+    "titlesWithMultipleEvents": 117,
+    "titlesWithBothInForceAndUpcoming": 12,
     "duplicateKeys": 0,
     "statusConsistentWithDate": true
   },
   "universe": {
-    "openapiCurrent": 2899,
-    "openapiFuture": 5843,
-    "openapiUpcoming": 177
+    "openapiCurrent": 2956,
+    "openapiFuture": 6036,
+    "openapiUpcoming": 135
   },
   "items": [
     {
@@ -58,7 +59,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -129,7 +130,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -206,7 +207,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -295,7 +296,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -366,7 +367,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -449,7 +450,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -508,7 +509,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -567,7 +568,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -626,7 +627,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -709,7 +710,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -768,7 +769,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -793,8 +794,8 @@
       },
       "originalTitle": "법인세법 시행령",
       "eventIndex": 1,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 5,
+      "sameTitlePastCount": 5,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -820,6 +821,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290843_law_084_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292121_law_084_2026-12-03_타법개정"
         }
       ]
     },
@@ -833,7 +840,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -858,8 +865,8 @@
       },
       "originalTitle": "산업안전보건법 시행규칙",
       "eventIndex": 1,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 6,
+      "sameTitlePastCount": 6,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -885,6 +892,18 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288431_law_169_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-02",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-02_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-03_일부개정"
         }
       ]
     },
@@ -898,7 +917,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -951,7 +970,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -1016,7 +1035,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -1075,7 +1094,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -1140,7 +1159,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -1205,7 +1224,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -1270,7 +1289,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -1317,7 +1336,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -1370,7 +1389,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1447,7 +1466,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1524,7 +1543,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1577,7 +1596,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1602,8 +1621,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 1,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -1659,6 +1678,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -1672,7 +1697,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -1761,7 +1786,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -332,
+      "daysUntil": -340,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -1850,7 +1875,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -1915,7 +1940,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -1980,7 +2005,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "국토교통부",
       "categories": [
         "공정거래"
@@ -2027,7 +2052,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "국토교통부",
       "categories": [
         "공정거래"
@@ -2080,7 +2105,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -2139,7 +2164,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -2204,7 +2229,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -2263,7 +2288,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -2340,7 +2365,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -2387,7 +2412,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -2434,7 +2459,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2523,7 +2548,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2612,7 +2637,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2683,7 +2708,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2766,7 +2791,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -2825,7 +2850,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -2878,7 +2903,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2937,7 +2962,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2996,7 +3021,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3055,7 +3080,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3114,7 +3139,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -3139,8 +3164,8 @@
       },
       "originalTitle": "근로복지기본법 시행령",
       "eventIndex": 1,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -3160,6 +3185,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288733_law_028_2026-08-25_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292107_law_028_2026-12-03_타법개정"
         }
       ]
     },
@@ -3173,7 +3204,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -3262,7 +3293,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -3288,8 +3319,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률",
       "eventIndex": 1,
       "eventCount": 6,
-      "sameTitlePastCount": 5,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-01-02",
@@ -3324,7 +3355,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_280153_law_048_2026-12-03_일부개정"
         }
       ]
@@ -3339,7 +3370,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -3392,7 +3423,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -3445,7 +3476,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3504,7 +3535,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3563,7 +3594,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3588,8 +3619,8 @@
       },
       "originalTitle": "법인세법 시행령",
       "eventIndex": 2,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 5,
+      "sameTitlePastCount": 5,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -3615,6 +3646,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290843_law_084_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292121_law_084_2026-12-03_타법개정"
         }
       ]
     },
@@ -3628,7 +3665,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -3675,7 +3712,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -3758,7 +3795,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -3783,8 +3820,8 @@
       },
       "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행령",
       "eventIndex": 1,
-      "eventCount": 6,
-      "sameTitlePastCount": 6,
+      "eventCount": 7,
+      "sameTitlePastCount": 7,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -3822,6 +3859,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_288883_law_232_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292127_law_232_2026-12-03_타법개정"
         }
       ]
     },
@@ -3835,7 +3878,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -3882,7 +3925,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -3929,7 +3972,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -3976,7 +4019,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -4029,7 +4072,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -4094,7 +4137,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "행정안전부",
       "categories": [
         "안전"
@@ -4147,7 +4190,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -4172,8 +4215,8 @@
       },
       "originalTitle": "액화석유가스의 안전관리 및 사업법 시행규칙",
       "eventIndex": 1,
-      "eventCount": 1,
-      "sameTitlePastCount": 1,
+      "eventCount": 2,
+      "sameTitlePastCount": 2,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -4181,6 +4224,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_282369_law_192_2026-01-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292407_law_192_2026-12-01_타법개정"
         }
       ]
     },
@@ -4194,7 +4243,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -4259,7 +4308,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -4330,7 +4379,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -4443,7 +4492,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4490,7 +4539,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4555,7 +4604,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4614,7 +4663,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -4661,7 +4710,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -4714,7 +4763,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -4761,7 +4810,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4814,7 +4863,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4839,8 +4888,8 @@
       },
       "originalTitle": "종합부동산세법 시행령",
       "eventIndex": 1,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -4860,6 +4909,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290557_law_094_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292147_law_094_2026-12-03_타법개정"
         }
       ]
     },
@@ -4873,7 +4928,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4926,7 +4981,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4979,7 +5034,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -5056,7 +5111,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -5081,8 +5136,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 2,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -5138,6 +5193,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -5151,7 +5212,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -5198,7 +5259,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -5263,7 +5324,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "해양수산부",
       "categories": [
         "환경"
@@ -5310,7 +5371,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -5369,7 +5430,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -331,
+      "daysUntil": -339,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -5416,7 +5477,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -327,
+      "daysUntil": -335,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5481,7 +5542,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -327,
+      "daysUntil": -335,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5540,7 +5601,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -311,
+      "daysUntil": -319,
       "ministry": "보건복지부",
       "categories": [
         "인사노무"
@@ -5593,7 +5654,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -306,
+      "daysUntil": -314,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -5658,7 +5719,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -5717,7 +5778,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5806,7 +5867,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -5859,7 +5920,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -5930,7 +5991,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -5983,7 +6044,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "행정안전부",
       "categories": [
         "안전"
@@ -6036,7 +6097,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -6089,7 +6150,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -6136,7 +6197,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -6189,7 +6250,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -6242,7 +6303,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6301,7 +6362,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -301,
+      "daysUntil": -309,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6372,7 +6433,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -299,
+      "daysUntil": -307,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -6461,7 +6522,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -292,
+      "daysUntil": -300,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -6520,7 +6581,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -283,
+      "daysUntil": -291,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6567,7 +6628,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -283,
+      "daysUntil": -291,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -6650,7 +6711,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -283,
+      "daysUntil": -291,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6703,7 +6764,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -279,
+      "daysUntil": -287,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6798,7 +6859,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -6851,7 +6912,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -6898,7 +6959,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -6969,7 +7030,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7052,7 +7113,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7111,7 +7172,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7136,8 +7197,8 @@
       },
       "originalTitle": "법인세법 시행령",
       "eventIndex": 3,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 5,
+      "sameTitlePastCount": 5,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -7163,6 +7224,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290843_law_084_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292121_law_084_2026-12-03_타법개정"
         }
       ]
     },
@@ -7176,7 +7243,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7201,8 +7268,8 @@
       },
       "originalTitle": "종합부동산세법 시행령",
       "eventIndex": 2,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -7222,6 +7289,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290557_law_094_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292147_law_094_2026-12-03_타법개정"
         }
       ]
     },
@@ -7235,7 +7308,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -275,
+      "daysUntil": -283,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -7282,7 +7355,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -273,
+      "daysUntil": -281,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -7347,7 +7420,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -273,
+      "daysUntil": -281,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -7400,7 +7473,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -272,
+      "daysUntil": -280,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -7447,7 +7520,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -271,
+      "daysUntil": -279,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -7494,7 +7567,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -271,
+      "daysUntil": -279,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -7553,7 +7626,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -268,
+      "daysUntil": -276,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -7612,7 +7685,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -268,
+      "daysUntil": -276,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -7701,7 +7774,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -272,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -7760,7 +7833,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -272,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -7807,7 +7880,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -272,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -7854,7 +7927,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -272,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -7901,7 +7974,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -272,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -7984,7 +8057,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -262,
+      "daysUntil": -270,
       "ministry": "국토교통부",
       "categories": [
         "환경"
@@ -8031,7 +8104,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -257,
+      "daysUntil": -265,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -8102,7 +8175,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -257,
+      "daysUntil": -265,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -8173,7 +8246,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -257,
+      "daysUntil": -265,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -8262,7 +8335,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -257,
+      "daysUntil": -265,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -8375,7 +8448,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -255,
+      "daysUntil": -263,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8446,7 +8519,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -255,
+      "daysUntil": -263,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8517,7 +8590,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -255,
+      "daysUntil": -263,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8570,7 +8643,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -255,
+      "daysUntil": -263,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8641,7 +8714,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -255,
+      "daysUntil": -263,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8712,7 +8785,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -254,
+      "daysUntil": -262,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -8737,8 +8810,8 @@
       },
       "originalTitle": "고압가스 안전관리법 시행령",
       "eventIndex": 1,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -8752,6 +8825,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_286839_law_210_2026-06-09_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292229_law_210_2026-12-01_타법개정"
         }
       ]
     },
@@ -8765,7 +8844,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -254,
+      "daysUntil": -262,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -8836,7 +8915,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -254,
+      "daysUntil": -262,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -8895,7 +8974,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -254,
+      "daysUntil": -262,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -8954,7 +9033,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -254,
+      "daysUntil": -262,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9019,7 +9098,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -254,
+      "daysUntil": -262,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9072,7 +9151,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -254,
+      "daysUntil": -262,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9125,7 +9204,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -9150,8 +9229,8 @@
       },
       "originalTitle": "근로복지기본법 시행령",
       "eventIndex": 2,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -9171,6 +9250,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288733_law_028_2026-08-25_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292107_law_028_2026-12-03_타법개정"
         }
       ]
     },
@@ -9184,7 +9269,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -9231,7 +9316,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9302,7 +9387,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -9327,8 +9412,8 @@
       },
       "originalTitle": "도시가스사업법 시행령",
       "eventIndex": 1,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -9342,6 +9427,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_292001_law_194_2026-11-27_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292239_law_194_2026-12-01_타법개정"
         }
       ]
     },
@@ -9355,7 +9446,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -9408,7 +9499,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9455,7 +9546,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -9508,7 +9599,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -9533,9 +9624,9 @@
       },
       "originalTitle": "산업안전보건법 시행령",
       "eventIndex": 1,
-      "eventCount": 4,
+      "eventCount": 5,
       "sameTitlePastCount": 4,
-      "sameTitleUpcomingCount": 0,
+      "sameTitleUpcomingCount": 1,
       "timeline": [
         {
           "effectiveDate": "2026-03-24",
@@ -9560,6 +9651,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288347_law_168_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법개정",
+          "status": "시행예정",
+          "id": "matched_2026_292361_law_168_2026-12-08_타법개정"
         }
       ]
     },
@@ -9573,7 +9670,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -9598,8 +9695,8 @@
       },
       "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행령",
       "eventIndex": 2,
-      "eventCount": 6,
-      "sameTitlePastCount": 6,
+      "eventCount": 7,
+      "sameTitlePastCount": 7,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -9637,6 +9734,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_288883_law_232_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292127_law_232_2026-12-03_타법개정"
         }
       ]
     },
@@ -9650,7 +9753,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -9715,7 +9818,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9768,7 +9871,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9827,7 +9930,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9880,7 +9983,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -9993,7 +10096,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -10058,7 +10161,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10117,7 +10220,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10164,7 +10267,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10229,7 +10332,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10282,7 +10385,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10335,7 +10438,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -258,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -10394,7 +10497,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -248,
+      "daysUntil": -256,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10471,7 +10574,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -248,
+      "daysUntil": -256,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10548,7 +10651,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -248,
+      "daysUntil": -256,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10643,7 +10746,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -248,
+      "daysUntil": -256,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10714,7 +10817,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -248,
+      "daysUntil": -256,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10785,7 +10888,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -248,
+      "daysUntil": -256,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10874,7 +10977,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -248,
+      "daysUntil": -256,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10939,7 +11042,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -243,
+      "daysUntil": -251,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11028,7 +11131,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -243,
+      "daysUntil": -251,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -11053,8 +11156,8 @@
       },
       "originalTitle": "도시가스사업법 시행규칙",
       "eventIndex": 1,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -11068,6 +11171,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_289257_law_195_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292389_law_195_2026-12-01_타법개정"
         }
       ]
     },
@@ -11081,7 +11190,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -243,
+      "daysUntil": -251,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -11152,7 +11261,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -243,
+      "daysUntil": -251,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11199,7 +11308,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -242,
+      "daysUntil": -250,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11288,7 +11397,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -242,
+      "daysUntil": -250,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11359,7 +11468,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -242,
+      "daysUntil": -250,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11442,7 +11551,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -240,
+      "daysUntil": -248,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11525,7 +11634,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -236,
+      "daysUntil": -244,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11608,7 +11717,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -236,
+      "daysUntil": -244,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -11673,7 +11782,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -236,
+      "daysUntil": -244,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -11720,7 +11829,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -234,
+      "daysUntil": -242,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -11745,8 +11854,8 @@
       },
       "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행규칙",
       "eventIndex": 1,
-      "eventCount": 1,
-      "sameTitlePastCount": 1,
+      "eventCount": 2,
+      "sameTitlePastCount": 2,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -11754,6 +11863,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_285509_law_233_2026-04-09_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292395_law_233_2026-12-01_타법개정"
         }
       ]
     },
@@ -11767,7 +11882,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -222,
+      "daysUntil": -230,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -11826,7 +11941,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -222,
+      "daysUntil": -230,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11879,7 +11994,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -222,
+      "daysUntil": -230,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11944,7 +12059,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -220,
+      "daysUntil": -228,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -11969,8 +12084,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 3,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -12026,6 +12141,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -12039,7 +12160,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -219,
+      "daysUntil": -227,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -12116,7 +12237,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -219,
+      "daysUntil": -227,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -12193,7 +12314,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -219,
+      "daysUntil": -227,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -12218,8 +12339,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 4,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -12275,6 +12396,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -12288,7 +12415,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -215,
+      "daysUntil": -223,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -12313,8 +12440,8 @@
       },
       "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행령",
       "eventIndex": 3,
-      "eventCount": 6,
-      "sameTitlePastCount": 6,
+      "eventCount": 7,
+      "sameTitlePastCount": 7,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -12352,6 +12479,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_288883_law_232_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292127_law_232_2026-12-03_타법개정"
         }
       ]
     },
@@ -12365,7 +12498,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -215,
+      "daysUntil": -223,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -12478,7 +12611,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -214,
+      "daysUntil": -222,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -12543,7 +12676,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -214,
+      "daysUntil": -222,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -12614,7 +12747,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -213,
+      "daysUntil": -221,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -12667,7 +12800,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -212,
+      "daysUntil": -220,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -12762,7 +12895,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -212,
+      "daysUntil": -220,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -12821,7 +12954,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -212,
+      "daysUntil": -220,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -12886,7 +13019,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -212,
+      "daysUntil": -220,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -12945,7 +13078,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -207,
+      "daysUntil": -215,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -13010,7 +13143,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -207,
+      "daysUntil": -215,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13099,7 +13232,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -207,
+      "daysUntil": -215,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13158,7 +13291,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -205,
+      "daysUntil": -213,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -13241,7 +13374,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13312,7 +13445,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13383,7 +13516,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13460,7 +13593,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13543,7 +13676,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13632,7 +13765,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -13691,7 +13824,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13744,7 +13877,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13809,7 +13942,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13856,7 +13989,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13915,7 +14048,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13968,7 +14101,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -14015,7 +14148,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -14068,7 +14201,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -209,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -14127,7 +14260,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -199,
+      "daysUntil": -207,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -14174,7 +14307,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -199,
+      "daysUntil": -207,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -14221,7 +14354,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -194,
+      "daysUntil": -202,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -14286,7 +14419,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -194,
+      "daysUntil": -202,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -14345,7 +14478,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -193,
+      "daysUntil": -201,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -14398,7 +14531,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -193,
+      "daysUntil": -201,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -14451,7 +14584,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -187,
+      "daysUntil": -195,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -14564,7 +14697,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -187,
+      "daysUntil": -195,
       "ministry": "금융위원회",
       "categories": [
         "지배구조"
@@ -14611,7 +14744,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -187,
+      "daysUntil": -195,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -14658,7 +14791,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -185,
+      "daysUntil": -193,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -14711,7 +14844,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -185,
+      "daysUntil": -193,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -14764,7 +14897,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -185,
+      "daysUntil": -193,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -14817,7 +14950,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -185,
+      "daysUntil": -193,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -14876,7 +15009,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -185,
+      "daysUntil": -193,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -14935,7 +15068,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -185,
+      "daysUntil": -193,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -14988,7 +15121,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -185,
+      "daysUntil": -193,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -15035,7 +15168,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -181,
+      "daysUntil": -189,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -15112,7 +15245,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -181,
+      "daysUntil": -189,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -15183,7 +15316,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -181,
+      "daysUntil": -189,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -15208,8 +15341,8 @@
       },
       "originalTitle": "산업안전보건법 시행규칙",
       "eventIndex": 2,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 6,
+      "sameTitlePastCount": 6,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -15235,6 +15368,18 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288431_law_169_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-02",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-02_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-03_일부개정"
         }
       ]
     },
@@ -15248,7 +15393,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -181,
+      "daysUntil": -189,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -15273,8 +15418,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 5,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -15330,6 +15475,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -15343,7 +15494,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -180,
+      "daysUntil": -188,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -15402,7 +15553,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -180,
+      "daysUntil": -188,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -15485,7 +15636,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -180,
+      "daysUntil": -188,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -15568,7 +15719,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -179,
+      "daysUntil": -187,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -15594,8 +15745,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률",
       "eventIndex": 2,
       "eventCount": 6,
-      "sameTitlePastCount": 5,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-01-02",
@@ -15630,7 +15781,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_280153_law_048_2026-12-03_일부개정"
         }
       ]
@@ -15645,7 +15796,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -179,
+      "daysUntil": -187,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -15671,8 +15822,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률",
       "eventIndex": 3,
       "eventCount": 6,
-      "sameTitlePastCount": 5,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-01-02",
@@ -15707,7 +15858,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_280153_law_048_2026-12-03_일부개정"
         }
       ]
@@ -15722,7 +15873,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -179,
+      "daysUntil": -187,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -15748,8 +15899,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률 시행령",
       "eventIndex": 1,
       "eventCount": 3,
-      "sameTitlePastCount": 2,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 3,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-06-03",
@@ -15766,7 +15917,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_286633_law_049_2026-12-03_일부개정"
         }
       ]
@@ -15781,7 +15932,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -179,
+      "daysUntil": -187,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -15834,7 +15985,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -179,
+      "daysUntil": -187,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -15887,7 +16038,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -179,
+      "daysUntil": -187,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -15952,7 +16103,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -179,
+      "daysUntil": -187,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16005,7 +16156,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -173,
+      "daysUntil": -181,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -16030,8 +16181,8 @@
       },
       "originalTitle": "고압가스 안전관리법 시행령",
       "eventIndex": 2,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -16045,6 +16196,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_286839_law_210_2026-06-09_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292229_law_210_2026-12-01_타법개정"
         }
       ]
     },
@@ -16058,7 +16215,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -173,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16123,7 +16280,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -173,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16194,7 +16351,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -171,
+      "daysUntil": -179,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -16241,7 +16398,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "국토교통부,기후에너지환경부",
       "categories": [
         "환경"
@@ -16288,7 +16445,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16335,7 +16492,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16388,7 +16545,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16441,7 +16598,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -16494,7 +16651,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16547,7 +16704,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16594,7 +16751,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16653,7 +16810,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16742,7 +16899,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16795,7 +16952,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -160,
+      "daysUntil": -168,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16842,7 +16999,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -159,
+      "daysUntil": -167,
       "ministry": "국토교통부",
       "categories": [
         "공정거래"
@@ -16895,7 +17052,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -159,
+      "daysUntil": -167,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -16960,7 +17117,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -158,
+      "daysUntil": -166,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -17025,7 +17182,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -158,
+      "daysUntil": -166,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -17090,7 +17247,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -158,
+      "daysUntil": -166,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -17149,7 +17306,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -158,
+      "daysUntil": -166,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -17214,7 +17371,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -156,
+      "daysUntil": -164,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -17309,7 +17466,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -156,
+      "daysUntil": -164,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -17334,8 +17491,8 @@
       },
       "originalTitle": "산업안전보건법 시행규칙",
       "eventIndex": 3,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 6,
+      "sameTitlePastCount": 6,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -17361,6 +17518,18 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288431_law_169_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-02",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-02_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-03_일부개정"
         }
       ]
     },
@@ -17374,7 +17543,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -156,
+      "daysUntil": -164,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -17399,9 +17568,9 @@
       },
       "originalTitle": "산업안전보건법 시행령",
       "eventIndex": 2,
-      "eventCount": 4,
+      "eventCount": 5,
       "sameTitlePastCount": 4,
-      "sameTitleUpcomingCount": 0,
+      "sameTitleUpcomingCount": 1,
       "timeline": [
         {
           "effectiveDate": "2026-03-24",
@@ -17426,6 +17595,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288347_law_168_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법개정",
+          "status": "시행예정",
+          "id": "matched_2026_292361_law_168_2026-12-08_타법개정"
         }
       ]
     },
@@ -17439,7 +17614,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -156,
+      "daysUntil": -164,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -17498,7 +17673,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -152,
+      "daysUntil": -160,
       "ministry": "국민권익위원회",
       "categories": [
         "지배구조"
@@ -17545,7 +17720,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -152,
+      "daysUntil": -160,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -17658,7 +17833,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -17729,7 +17904,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -17806,7 +17981,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -17895,7 +18070,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -17978,7 +18153,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -18031,7 +18206,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -18057,8 +18232,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률",
       "eventIndex": 4,
       "eventCount": 6,
-      "sameTitlePastCount": 5,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-01-02",
@@ -18093,7 +18268,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_280153_law_048_2026-12-03_일부개정"
         }
       ]
@@ -18108,7 +18283,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -18134,8 +18309,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률 시행령",
       "eventIndex": 2,
       "eventCount": 3,
-      "sameTitlePastCount": 2,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 3,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-06-03",
@@ -18152,7 +18327,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_286633_law_049_2026-12-03_일부개정"
         }
       ]
@@ -18167,7 +18342,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -18238,7 +18413,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -18297,7 +18472,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -18356,7 +18531,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -18439,7 +18614,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -18464,8 +18639,8 @@
       },
       "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행령",
       "eventIndex": 4,
-      "eventCount": 6,
-      "sameTitlePastCount": 6,
+      "eventCount": 7,
+      "sameTitlePastCount": 7,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -18503,6 +18678,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_288883_law_232_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292127_law_232_2026-12-03_타법개정"
         }
       ]
     },
@@ -18516,7 +18697,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -18575,7 +18756,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -18600,8 +18781,8 @@
       },
       "originalTitle": "소방시설 설치 및 관리에 관한 법률 시행규칙",
       "eventIndex": 1,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -18615,6 +18796,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_291409_law_174_2026-10-19_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-04",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292557_law_174_2026-12-04_일부개정"
         }
       ]
     },
@@ -18628,7 +18815,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -18693,7 +18880,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -18752,7 +18939,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -18777,8 +18964,8 @@
       },
       "originalTitle": "소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법 시행규칙",
       "eventIndex": 1,
-      "eventCount": 1,
-      "sameTitlePastCount": 1,
+      "eventCount": 2,
+      "sameTitlePastCount": 2,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -18786,6 +18973,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_288057_law_255_2026-07-01_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292403_law_255_2026-12-01_타법개정"
         }
       ]
     },
@@ -18799,7 +18992,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -18858,7 +19051,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -18923,7 +19116,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -18970,7 +19163,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19017,7 +19210,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -19076,7 +19269,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -19129,7 +19322,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19206,7 +19399,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19259,7 +19452,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19284,8 +19477,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 6,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -19341,6 +19534,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -19354,7 +19553,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19379,8 +19578,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 7,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -19436,6 +19635,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -19449,7 +19654,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -19496,7 +19701,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -19521,8 +19726,8 @@
       },
       "originalTitle": "하도급거래 공정화에 관한 법률 시행령",
       "eventIndex": 1,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -19542,6 +19747,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288455_law_047_2026-08-11_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292287_law_047_2026-12-01_타법개정"
         }
       ]
     },
@@ -19555,7 +19766,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19602,7 +19813,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -151,
+      "daysUntil": -159,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19661,7 +19872,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -145,
+      "daysUntil": -153,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -19738,7 +19949,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -145,
+      "daysUntil": -153,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -19809,7 +20020,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -145,
+      "daysUntil": -153,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -19874,7 +20085,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -145,
+      "daysUntil": -153,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -19939,7 +20150,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -143,
+      "daysUntil": -151,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -20004,7 +20215,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -137,
+      "daysUntil": -145,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -20099,7 +20310,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -131,
+      "daysUntil": -139,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -20158,7 +20369,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -131,
+      "daysUntil": -139,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -20211,7 +20422,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -129,
+      "daysUntil": -137,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -20270,7 +20481,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -129,
+      "daysUntil": -137,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -20329,7 +20540,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -124,
+      "daysUntil": -132,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -20400,7 +20611,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -124,
+      "daysUntil": -132,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -20425,9 +20636,9 @@
       },
       "originalTitle": "산업안전보건법 시행령",
       "eventIndex": 3,
-      "eventCount": 4,
+      "eventCount": 5,
       "sameTitlePastCount": 4,
-      "sameTitleUpcomingCount": 0,
+      "sameTitleUpcomingCount": 1,
       "timeline": [
         {
           "effectiveDate": "2026-03-24",
@@ -20452,6 +20663,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288347_law_168_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법개정",
+          "status": "시행예정",
+          "id": "matched_2026_292361_law_168_2026-12-08_타법개정"
         }
       ]
     },
@@ -20465,7 +20682,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -124,
+      "daysUntil": -132,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -20578,7 +20795,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -121,
+      "daysUntil": -129,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -20649,7 +20866,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -121,
+      "daysUntil": -129,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -20720,7 +20937,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -120,
+      "daysUntil": -128,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -20791,7 +21008,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -120,
+      "daysUntil": -128,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -20816,8 +21033,8 @@
       },
       "originalTitle": "산업안전보건법 시행규칙",
       "eventIndex": 4,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 6,
+      "sameTitlePastCount": 6,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -20843,6 +21060,18 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288431_law_169_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-02",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-02_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-03_일부개정"
         }
       ]
     },
@@ -20856,7 +21085,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -120,
+      "daysUntil": -128,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -20881,9 +21110,9 @@
       },
       "originalTitle": "산업안전보건법 시행령",
       "eventIndex": 4,
-      "eventCount": 4,
+      "eventCount": 5,
       "sameTitlePastCount": 4,
-      "sameTitleUpcomingCount": 0,
+      "sameTitleUpcomingCount": 1,
       "timeline": [
         {
           "effectiveDate": "2026-03-24",
@@ -20908,6 +21137,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288347_law_168_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법개정",
+          "status": "시행예정",
+          "id": "matched_2026_292361_law_168_2026-12-08_타법개정"
         }
       ]
     },
@@ -20921,7 +21156,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -125,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -21010,7 +21245,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -125,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -21123,7 +21358,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -125,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -21148,8 +21383,8 @@
       },
       "originalTitle": "하도급거래 공정화에 관한 법률 시행령",
       "eventIndex": 2,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -21169,6 +21404,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288455_law_047_2026-08-11_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292287_law_047_2026-12-01_타법개정"
         }
       ]
     },
@@ -21182,7 +21423,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -110,
+      "daysUntil": -118,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -21271,7 +21512,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -110,
+      "daysUntil": -118,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -21324,7 +21565,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -110,
+      "daysUntil": -118,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -21349,8 +21590,8 @@
       },
       "originalTitle": "하도급거래 공정화에 관한 법률 시행령",
       "eventIndex": 3,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -21370,6 +21611,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288455_law_047_2026-08-11_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292287_law_047_2026-12-01_타법개정"
         }
       ]
     },
@@ -21383,7 +21630,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -103,
+      "daysUntil": -111,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -21430,7 +21677,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -21495,7 +21742,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -21566,7 +21813,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -21637,7 +21884,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -21708,7 +21955,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -21767,7 +22014,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -21820,7 +22067,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -21879,7 +22126,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -21932,7 +22179,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -101,
+      "daysUntil": -109,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -22003,7 +22250,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -96,
+      "daysUntil": -104,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22056,7 +22303,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -96,
+      "daysUntil": -104,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22081,8 +22328,8 @@
       },
       "originalTitle": "근로복지기본법 시행령",
       "eventIndex": 3,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -22102,6 +22349,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_288733_law_028_2026-08-25_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292107_law_028_2026-12-03_타법개정"
         }
       ]
     },
@@ -22115,7 +22368,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -91,
+      "daysUntil": -99,
       "ministry": "행정안전부",
       "categories": [
         "안전"
@@ -22162,7 +22415,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -89,
+      "daysUntil": -97,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -22215,7 +22468,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -82,
+      "daysUntil": -90,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -22280,7 +22533,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -82,
+      "daysUntil": -90,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -22345,7 +22598,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -80,
+      "daysUntil": -88,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -22404,7 +22657,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -79,
+      "daysUntil": -87,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -22451,7 +22704,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -79,
+      "daysUntil": -87,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -22516,7 +22769,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -79,
+      "daysUntil": -87,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -22599,7 +22852,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -79,
+      "daysUntil": -87,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -22624,8 +22877,8 @@
       },
       "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행령",
       "eventIndex": 5,
-      "eventCount": 6,
-      "sameTitlePastCount": 6,
+      "eventCount": 7,
+      "sameTitlePastCount": 7,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -22663,6 +22916,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_288883_law_232_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292127_law_232_2026-12-03_타법개정"
         }
       ]
     },
@@ -22676,7 +22935,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -79,
+      "daysUntil": -87,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -22741,7 +23000,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -22812,7 +23071,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22883,7 +23142,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22954,7 +23213,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -23031,7 +23290,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -23084,7 +23343,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23167,7 +23426,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23256,7 +23515,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -23315,7 +23574,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -23368,7 +23627,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -23427,7 +23686,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23504,7 +23763,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23599,7 +23858,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23694,7 +23953,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23765,7 +24024,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -23790,8 +24049,8 @@
       },
       "originalTitle": "도시가스사업법 시행규칙",
       "eventIndex": 2,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -23805,6 +24064,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_289257_law_195_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292389_law_195_2026-12-01_타법개정"
         }
       ]
     },
@@ -23818,7 +24083,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -23901,7 +24166,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -23926,8 +24191,8 @@
       },
       "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행령",
       "eventIndex": 6,
-      "eventCount": 6,
-      "sameTitlePastCount": 6,
+      "eventCount": 7,
+      "sameTitlePastCount": 7,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -23965,6 +24230,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_288883_law_232_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292127_law_232_2026-12-03_타법개정"
         }
       ]
     },
@@ -23978,7 +24249,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24031,7 +24302,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24078,7 +24349,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -24131,7 +24402,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -24184,7 +24455,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -24209,8 +24480,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 8,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -24266,6 +24537,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -24279,7 +24556,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24350,7 +24627,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24439,7 +24716,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -72,
+      "daysUntil": -80,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24486,7 +24763,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -76,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24575,7 +24852,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -64,
+      "daysUntil": -72,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24646,7 +24923,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -64,
+      "daysUntil": -72,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24699,7 +24976,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -64,
+      "daysUntil": -72,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24770,7 +25047,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -64,
+      "daysUntil": -72,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24841,7 +25118,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -61,
+      "daysUntil": -69,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -24867,8 +25144,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률",
       "eventIndex": 5,
       "eventCount": 6,
-      "sameTitlePastCount": 5,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-01-02",
@@ -24903,7 +25180,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_280153_law_048_2026-12-03_일부개정"
         }
       ]
@@ -24918,7 +25195,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -61,
+      "daysUntil": -69,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -24965,7 +25242,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -59,
+      "daysUntil": -67,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -24990,8 +25267,8 @@
       },
       "originalTitle": "법인세법 시행령",
       "eventIndex": 4,
-      "eventCount": 4,
-      "sameTitlePastCount": 4,
+      "eventCount": 5,
+      "sameTitlePastCount": 5,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -25017,6 +25294,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290843_law_084_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292121_law_084_2026-12-03_타법개정"
         }
       ]
     },
@@ -25030,7 +25313,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -59,
+      "daysUntil": -67,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -25119,7 +25402,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -59,
+      "daysUntil": -67,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -25232,7 +25515,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -59,
+      "daysUntil": -67,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -25297,7 +25580,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -59,
+      "daysUntil": -67,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -25362,7 +25645,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -59,
+      "daysUntil": -67,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -25387,8 +25670,8 @@
       },
       "originalTitle": "종합부동산세법 시행령",
       "eventIndex": 3,
-      "eventCount": 3,
-      "sameTitlePastCount": 3,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -25408,6 +25691,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290557_law_094_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292147_law_094_2026-12-03_타법개정"
         }
       ]
     },
@@ -25421,7 +25710,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -59,
+      "daysUntil": -67,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -25446,8 +25735,8 @@
       },
       "originalTitle": "지방세법 시행령",
       "eventIndex": 9,
-      "eventCount": 9,
-      "sameTitlePastCount": 9,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -25503,6 +25792,12 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
         }
       ]
     },
@@ -25516,7 +25811,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -25605,7 +25900,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -25630,15 +25925,21 @@
       },
       "originalTitle": "근로감독관규정",
       "eventIndex": 1,
-      "eventCount": 1,
+      "eventCount": 2,
       "sameTitlePastCount": 1,
-      "sameTitleUpcomingCount": 0,
+      "sameTitleUpcomingCount": 1,
       "timeline": [
         {
           "effectiveDate": "2026-10-02",
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_290371_law_211_2026-10-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법폐지",
+          "status": "시행예정",
+          "id": "matched_2026_292351_law_211_2026-12-08_타법폐지"
         }
       ]
     },
@@ -25652,7 +25953,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -25723,7 +26024,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -25770,7 +26071,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -25841,7 +26142,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -25900,7 +26201,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -25959,7 +26260,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -26024,7 +26325,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -26113,7 +26414,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -26226,7 +26527,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -26285,7 +26586,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "보건복지부",
       "categories": [
         "인사노무"
@@ -26338,7 +26639,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -26403,7 +26704,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -26468,7 +26769,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -26557,7 +26858,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -58,
+      "daysUntil": -66,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -26610,7 +26911,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -54,
+      "daysUntil": -62,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -26681,7 +26982,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -54,
+      "daysUntil": -62,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -26746,7 +27047,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -26811,7 +27112,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -26882,7 +27183,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -26965,7 +27266,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27054,7 +27355,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -27107,7 +27408,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -27178,7 +27479,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27225,7 +27526,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27272,7 +27573,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -52,
+      "daysUntil": -60,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27319,7 +27620,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -47,
+      "daysUntil": -55,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -27432,7 +27733,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -46,
+      "daysUntil": -54,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -27485,7 +27786,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -41,
+      "daysUntil": -49,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -27510,8 +27811,8 @@
       },
       "originalTitle": "소방시설 설치 및 관리에 관한 법률 시행규칙",
       "eventIndex": 2,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -27525,6 +27826,12 @@
           "amendmentType": "타법개정",
           "status": "현행",
           "id": "matched_2026_291409_law_174_2026-10-19_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-04",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292557_law_174_2026-12-04_일부개정"
         }
       ]
     },
@@ -27538,7 +27845,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -41,
+      "daysUntil": -49,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -27597,7 +27904,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -40,
+      "daysUntil": -48,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -27644,7 +27951,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -38,
+      "daysUntil": -46,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -27697,7 +28004,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -38,
+      "daysUntil": -46,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -27768,7 +28075,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -41,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -27839,7 +28146,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -26,
+      "daysUntil": -34,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27892,7 +28199,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -26,
+      "daysUntil": -34,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27945,7 +28252,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -25,
+      "daysUntil": -33,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28040,7 +28347,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -19,
+      "daysUntil": -27,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -28105,7 +28412,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -19,
+      "daysUntil": -27,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28152,7 +28459,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -19,
+      "daysUntil": -27,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28217,7 +28524,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -19,
+      "daysUntil": -27,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -28264,7 +28571,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -19,
+      "daysUntil": -27,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -28335,7 +28642,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -28388,7 +28695,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -28459,7 +28766,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28542,7 +28849,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28631,7 +28938,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28708,7 +29015,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28803,7 +29110,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28874,7 +29181,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28945,7 +29252,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29034,7 +29341,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -17,
+      "daysUntil": -25,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29099,7 +29406,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -16,
+      "daysUntil": -24,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -29188,7 +29495,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -16,
+      "daysUntil": -24,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -29301,7 +29608,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -16,
+      "daysUntil": -24,
       "ministry": "해양수산부",
       "categories": [
         "환경"
@@ -29348,7 +29655,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -20,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -29373,15 +29680,27 @@
       },
       "originalTitle": "감염병의 예방 및 관리에 관한 법률 시행규칙",
       "eventIndex": 1,
-      "eventCount": 1,
-      "sameTitlePastCount": 1,
-      "sameTitleUpcomingCount": 0,
+      "eventCount": 3,
+      "sameTitlePastCount": 2,
+      "sameTitleUpcomingCount": 1,
       "timeline": [
         {
           "effectiveDate": "2026-11-17",
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_291925_law_204_2026-11-17_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292347_law_204_2026-12-03_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-10",
+          "amendmentType": "일부개정",
+          "status": "시행예정",
+          "id": "matched_2026_292347_law_204_2026-12-10_일부개정"
         }
       ]
     },
@@ -29395,7 +29714,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -20,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -29460,7 +29779,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -9,
+      "daysUntil": -17,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -29519,7 +29838,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -9,
+      "daysUntil": -17,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -29584,7 +29903,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -9,
+      "daysUntil": -17,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -29649,7 +29968,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -9,
+      "daysUntil": -17,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29708,7 +30027,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -2,
+      "daysUntil": -10,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -29779,7 +30098,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -2,
+      "daysUntil": -10,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -29838,7 +30157,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -2,
+      "daysUntil": -10,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -29897,7 +30216,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -2,
+      "daysUntil": -10,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -29944,7 +30263,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -2,
+      "daysUntil": -10,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -29969,8 +30288,8 @@
       },
       "originalTitle": "도시가스사업법 시행령",
       "eventIndex": 2,
-      "eventCount": 2,
-      "sameTitlePastCount": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
       "sameTitleUpcomingCount": 0,
       "timeline": [
         {
@@ -29984,6 +30303,755 @@
           "amendmentType": "일부개정",
           "status": "현행",
           "id": "matched_2026_292001_law_194_2026-11-27_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292239_law_194_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292229_law_210_2026-12-01_타법개정",
+      "title": "고압가스 안전관리법 시행령",
+      "summary": "고압가스 안전관리법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "002246",
+        "lsiSeq": "292229",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_210"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292229"
+      },
+      "originalTitle": "고압가스 안전관리법 시행령",
+      "eventIndex": 3,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-03-20",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_284513_law_210_2026-03-20_일부개정"
+        },
+        {
+          "effectiveDate": "2026-06-09",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_286839_law_210_2026-06-09_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292229_law_210_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292385_law_075_2026-12-01_타법개정",
+      "title": "국가첨단전략산업 경쟁력 강화 및 보호에 관한 특별조치법 시행규칙",
+      "summary": "국가첨단전략산업 경쟁력 강화 및 보호에 관한 특별조치법 시행규칙의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "산업통상부령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "정보보호"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "014325",
+        "lsiSeq": "292385",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_075"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292385"
+      },
+      "originalTitle": "국가첨단전략산업 경쟁력 강화 및 보호에 관한 특별조치법 시행규칙",
+      "eventIndex": 1,
+      "eventCount": 1,
+      "sameTitlePastCount": 1,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292385_law_075_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292279_law_043_2026-12-01_타법개정",
+      "title": "대리점 거래의 공정화에 관한 법률 시행령",
+      "summary": "대리점 거래의 공정화에 관한 법률 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "공정거래위원회",
+      "categories": [
+        "공정거래"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "012703",
+        "lsiSeq": "292279",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_043"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292279"
+      },
+      "originalTitle": "대리점거래의 공정화에 관한 법률 시행령",
+      "eventIndex": 1,
+      "eventCount": 1,
+      "sameTitlePastCount": 1,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292279_law_043_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292389_law_195_2026-12-01_타법개정",
+      "title": "도시가스사업법 시행규칙",
+      "summary": "도시가스사업법 시행규칙의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "산업통상부령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "007095",
+        "lsiSeq": "292389",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_195"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292389"
+      },
+      "originalTitle": "도시가스사업법 시행규칙",
+      "eventIndex": 3,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-03-31",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_285295_law_195_2026-03-31_일부개정"
+        },
+        {
+          "effectiveDate": "2026-09-18",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_289257_law_195_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292389_law_195_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292239_law_194_2026-12-01_타법개정",
+      "title": "도시가스사업법 시행령",
+      "summary": "도시가스사업법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "003420",
+        "lsiSeq": "292239",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_194"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292239"
+      },
+      "originalTitle": "도시가스사업법 시행령",
+      "eventIndex": 3,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-03-24",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_284727_law_194_2026-03-24_타법개정"
+        },
+        {
+          "effectiveDate": "2026-11-27",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292001_law_194_2026-11-27_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292239_law_194_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292395_law_233_2026-12-01_타법개정",
+      "title": "산업집적활성화 및 공장설립에 관한 법률 시행규칙",
+      "summary": "산업집적활성화 및 공장설립에 관한 법률 시행규칙의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "산업통상부령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "환경"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "006335",
+        "lsiSeq": "292395",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_233"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292395"
+      },
+      "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행규칙",
+      "eventIndex": 2,
+      "eventCount": 2,
+      "sameTitlePastCount": 2,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-04-09",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_285509_law_233_2026-04-09_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292395_law_233_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292403_law_255_2026-12-01_타법개정",
+      "title": "소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법 시행규칙",
+      "summary": "소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법 시행규칙의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "산업통상부령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "정보보호"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "009206",
+        "lsiSeq": "292403",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_255"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292403"
+      },
+      "originalTitle": "소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법 시행규칙",
+      "eventIndex": 2,
+      "eventCount": 2,
+      "sameTitlePastCount": 2,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-07-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_288057_law_255_2026-07-01_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292403_law_255_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292407_law_192_2026-12-01_타법개정",
+      "title": "액화석유가스의 안전관리 및 사업법 시행규칙",
+      "summary": "액화석유가스의 안전관리 및 사업법 시행규칙의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "산업통상부령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "007667",
+        "lsiSeq": "292407",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_192"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292407"
+      },
+      "originalTitle": "액화석유가스의 안전관리 및 사업법 시행규칙",
+      "eventIndex": 2,
+      "eventCount": 2,
+      "sameTitlePastCount": 2,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-02",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_282369_law_192_2026-01-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292407_law_192_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292255_law_191_2026-12-01_타법개정",
+      "title": "액화석유가스의 안전관리 및 사업법 시행령",
+      "summary": "액화석유가스의 안전관리 및 사업법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "산업통상부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "004132",
+        "lsiSeq": "292255",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_191"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292255"
+      },
+      "originalTitle": "액화석유가스의 안전관리 및 사업법 시행령",
+      "eventIndex": 1,
+      "eventCount": 1,
+      "sameTitlePastCount": 1,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292255_law_191_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292287_law_047_2026-12-01_타법개정",
+      "title": "하도급거래 공정화에 관한 법률 시행령",
+      "summary": "하도급거래 공정화에 관한 법률 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-01",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -6,
+      "ministry": "공정거래위원회",
+      "categories": [
+        "공정거래"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-01",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "005367",
+        "lsiSeq": "292287",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_047"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292287"
+      },
+      "originalTitle": "하도급거래 공정화에 관한 법률 시행령",
+      "eventIndex": 4,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-07-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_287201_law_047_2026-07-01_타법개정"
+        },
+        {
+          "effectiveDate": "2026-08-04",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_288455_law_047_2026-08-04_일부개정"
+        },
+        {
+          "effectiveDate": "2026-08-11",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_288455_law_047_2026-08-11_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292287_law_047_2026-12-01_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292337_law_169_2026-12-02_일부개정",
+      "title": "산업안전보건법 시행규칙",
+      "summary": "산업안전보건법 시행규칙의 2026년 일부개정사항",
+      "effectiveDate": "2026-12-02",
+      "announcedDate": "2026-12-02",
+      "lawType": "고용노동부령",
+      "amendmentType": "일부개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -5,
+      "ministry": "고용노동부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-02",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "일부개정"
+        }
+      ],
+      "meta": {
+        "lsId": "007364",
+        "lsiSeq": "292337",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_169"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292337"
+      },
+      "originalTitle": "산업안전보건법 시행규칙",
+      "eventIndex": 5,
+      "eventCount": 6,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_271485_law_169_2026-01-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-06-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_286657_law_169_2026-06-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-06-26",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_263749_law_169_2026-06-26_일부개정"
+        },
+        {
+          "effectiveDate": "2026-08-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_288431_law_169_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-02",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-02_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-03_일부개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292347_law_204_2026-12-03_일부개정",
+      "title": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+      "summary": "감염병의 예방 및 관리에 관한 법률 시행규칙의 2026년 일부개정사항",
+      "effectiveDate": "2026-12-03",
+      "announcedDate": "2026-12-03",
+      "lawType": "보건복지부령",
+      "amendmentType": "일부개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
+      "ministry": "보건복지부,질병관리청",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-03",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "일부개정"
+        }
+      ],
+      "meta": {
+        "lsId": "008083",
+        "lsiSeq": "292347",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_204"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292347"
+      },
+      "originalTitle": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+      "eventIndex": 2,
+      "eventCount": 3,
+      "sameTitlePastCount": 2,
+      "sameTitleUpcomingCount": 1,
+      "timeline": [
+        {
+          "effectiveDate": "2026-11-17",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_291925_law_204_2026-11-17_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292347_law_204_2026-12-03_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-10",
+          "amendmentType": "일부개정",
+          "status": "시행예정",
+          "id": "matched_2026_292347_law_204_2026-12-10_일부개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292107_law_028_2026-12-03_타법개정",
+      "title": "근로복지기본법 시행령",
+      "summary": "근로복지기본법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-03",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
+      "ministry": "고용노동부",
+      "categories": [
+        "인사노무"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-03",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "009264",
+        "lsiSeq": "292107",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_028"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292107"
+      },
+      "originalTitle": "근로복지기본법 시행령",
+      "eventIndex": 4,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-02",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_281225_law_028_2026-01-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-03-24",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_284691_law_028_2026-03-24_타법개정"
+        },
+        {
+          "effectiveDate": "2026-08-25",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_288733_law_028_2026-08-25_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292107_law_028_2026-12-03_타법개정"
         }
       ]
     },
@@ -29995,9 +31063,9 @@
       "announcedDate": "2025-12-02",
       "lawType": "법률",
       "amendmentType": "일부개정",
-      "status": "시행예정",
-      "inForce": false,
-      "daysUntil": 4,
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -30023,8 +31091,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률",
       "eventIndex": 6,
       "eventCount": 6,
-      "sameTitlePastCount": 5,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-01-02",
@@ -30059,7 +31127,7 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_280153_law_048_2026-12-03_일부개정"
         }
       ]
@@ -30072,9 +31140,9 @@
       "announcedDate": "2026-06-02",
       "lawType": "대통령령",
       "amendmentType": "일부개정",
-      "status": "시행예정",
-      "inForce": false,
-      "daysUntil": 4,
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -30100,8 +31168,8 @@
       "originalTitle": "대ㆍ중소기업 상생협력 촉진에 관한 법률 시행령",
       "eventIndex": 3,
       "eventCount": 3,
-      "sameTitlePastCount": 2,
-      "sameTitleUpcomingCount": 1,
+      "sameTitlePastCount": 3,
+      "sameTitleUpcomingCount": 0,
       "timeline": [
         {
           "effectiveDate": "2026-06-03",
@@ -30118,8 +31186,517 @@
         {
           "effectiveDate": "2026-12-03",
           "amendmentType": "일부개정",
-          "status": "시행예정",
+          "status": "현행",
           "id": "matched_2026_286633_law_049_2026-12-03_일부개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292121_law_084_2026-12-03_타법개정",
+      "title": "법인세법 시행령",
+      "summary": "법인세법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-03",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
+      "ministry": "재정경제부",
+      "categories": [
+        "재무회계"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-03",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "003608",
+        "lsiSeq": "292121",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_084"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292121"
+      },
+      "originalTitle": "법인세법 시행령",
+      "eventIndex": 5,
+      "eventCount": 5,
+      "sameTitlePastCount": 5,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_269543_law_084_2026-01-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-01-02",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_280853_law_084_2026-01-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-02-27",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_283635_law_084_2026-02-27_일부개정"
+        },
+        {
+          "effectiveDate": "2026-10-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_290843_law_084_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292121_law_084_2026-12-03_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292337_law_169_2026-12-03_일부개정",
+      "title": "산업안전보건법 시행규칙",
+      "summary": "산업안전보건법 시행규칙의 2026년 일부개정사항",
+      "effectiveDate": "2026-12-03",
+      "announcedDate": "2026-12-02",
+      "lawType": "고용노동부령",
+      "amendmentType": "일부개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
+      "ministry": "고용노동부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-03",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "일부개정"
+        }
+      ],
+      "meta": {
+        "lsId": "007364",
+        "lsiSeq": "292337",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_169"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292337"
+      },
+      "originalTitle": "산업안전보건법 시행규칙",
+      "eventIndex": 6,
+      "eventCount": 6,
+      "sameTitlePastCount": 6,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_271485_law_169_2026-01-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-06-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_286657_law_169_2026-06-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-06-26",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_263749_law_169_2026-06-26_일부개정"
+        },
+        {
+          "effectiveDate": "2026-08-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_288431_law_169_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-02",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-02_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292337_law_169_2026-12-03_일부개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292127_law_232_2026-12-03_타법개정",
+      "title": "산업집적활성화 및 공장설립에 관한 법률 시행령",
+      "summary": "산업집적활성화 및 공장설립에 관한 법률 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-03",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
+      "ministry": "산업통상부",
+      "categories": [
+        "환경"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-03",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "002351",
+        "lsiSeq": "292127",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_232"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292127"
+      },
+      "originalTitle": "산업집적활성화 및 공장설립에 관한 법률 시행령",
+      "eventIndex": 7,
+      "eventCount": 7,
+      "sameTitlePastCount": 7,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-02",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_280757_law_232_2026-01-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-03-24",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_284773_law_232_2026-03-24_타법개정"
+        },
+        {
+          "effectiveDate": "2026-04-28",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_285609_law_232_2026-04-28_일부개정"
+        },
+        {
+          "effectiveDate": "2026-07-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_287303_law_232_2026-07-01_타법개정"
+        },
+        {
+          "effectiveDate": "2026-09-11",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_285609_law_232_2026-09-11_일부개정"
+        },
+        {
+          "effectiveDate": "2026-09-18",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_288883_law_232_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292127_law_232_2026-12-03_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292147_law_094_2026-12-03_타법개정",
+      "title": "종합부동산세법 시행령",
+      "summary": "종합부동산세법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-03",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
+      "ministry": "재정경제부",
+      "categories": [
+        "재무회계"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-03",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "009968",
+        "lsiSeq": "292147",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_094"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292147"
+      },
+      "originalTitle": "종합부동산세법 시행령",
+      "eventIndex": 4,
+      "eventCount": 4,
+      "sameTitlePastCount": 4,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-02",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_280895_law_094_2026-01-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-02-27",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_283639_law_094_2026-02-27_일부개정"
+        },
+        {
+          "effectiveDate": "2026-10-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_290557_law_094_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292147_law_094_2026-12-03_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292159_law_087_2026-12-03_타법개정",
+      "title": "지방세법 시행령",
+      "summary": "지방세법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-03",
+      "announcedDate": "2026-12-01",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -4,
+      "ministry": "행정안전부",
+      "categories": [
+        "재무회계"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-03",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "005077",
+        "lsiSeq": "292159",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_087"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292159"
+      },
+      "originalTitle": "지방세법 시행령",
+      "eventIndex": 10,
+      "eventCount": 10,
+      "sameTitlePastCount": 10,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-01-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_282549_law_087_2026-01-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-01-02",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_281051_law_087_2026-01-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-04-23",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_285583_law_087_2026-04-23_타법개정"
+        },
+        {
+          "effectiveDate": "2026-04-24",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_285497_law_087_2026-04-24_일부개정"
+        },
+        {
+          "effectiveDate": "2026-06-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_286395_law_087_2026-06-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-07-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_286395_law_087_2026-07-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-07-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_287223_law_087_2026-07-01_타법개정"
+        },
+        {
+          "effectiveDate": "2026-09-18",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_288831_law_087_2026-09-18_타법개정"
+        },
+        {
+          "effectiveDate": "2026-10-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_290815_law_087_2026-10-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_292159_law_087_2026-12-03_타법개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292557_law_174_2026-12-04_일부개정",
+      "title": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+      "summary": "소방시설 설치 및 관리에 관한 법률 시행규칙의 2026년 일부개정사항",
+      "effectiveDate": "2026-12-04",
+      "announcedDate": "2026-12-04",
+      "lawType": "행정안전부령",
+      "amendmentType": "일부개정",
+      "status": "현행",
+      "inForce": true,
+      "daysUntil": -3,
+      "ministry": "소방청",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-04",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "일부개정"
+        }
+      ],
+      "meta": {
+        "lsId": "009730",
+        "lsiSeq": "292557",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_174"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292557"
+      },
+      "originalTitle": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+      "eventIndex": 3,
+      "eventCount": 3,
+      "sameTitlePastCount": 3,
+      "sameTitleUpcomingCount": 0,
+      "timeline": [
+        {
+          "effectiveDate": "2026-07-01",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_287831_law_174_2026-07-01_타법개정"
+        },
+        {
+          "effectiveDate": "2026-10-19",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_291409_law_174_2026-10-19_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-04",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292557_law_174_2026-12-04_일부개정"
+        }
+      ]
+    },
+    {
+      "id": "matched_2026_292351_law_211_2026-12-08_타법폐지",
+      "title": "근로감독관규정",
+      "summary": "근로감독관규정의 2026년 타법폐지사항",
+      "effectiveDate": "2026-12-08",
+      "announcedDate": "2026-12-07",
+      "lawType": "대통령령",
+      "amendmentType": "타법폐지",
+      "status": "시행예정",
+      "inForce": false,
+      "daysUntil": 1,
+      "ministry": "고용노동부",
+      "categories": [
+        "인사노무"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-08",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법폐지"
+        }
+      ],
+      "meta": {
+        "lsId": "003057",
+        "lsiSeq": "292351",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_211"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292351"
+      },
+      "originalTitle": "근로감독관규정",
+      "eventIndex": 2,
+      "eventCount": 2,
+      "sameTitlePastCount": 1,
+      "sameTitleUpcomingCount": 1,
+      "timeline": [
+        {
+          "effectiveDate": "2026-10-02",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_290371_law_211_2026-10-02_타법개정"
+        },
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법폐지",
+          "status": "시행예정",
+          "id": "matched_2026_292351_law_211_2026-12-08_타법폐지"
         }
       ]
     },
@@ -30133,7 +31710,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 9,
+      "daysUntil": 1,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -30195,6 +31772,53 @@
       ]
     },
     {
+      "id": "matched_2026_292561_law_019_2026-12-08_일부개정",
+      "title": "근로기준법 시행령",
+      "summary": "근로기준법 시행령의 2026년 일부개정사항",
+      "effectiveDate": "2026-12-08",
+      "announcedDate": "2026-12-07",
+      "lawType": "대통령령",
+      "amendmentType": "일부개정",
+      "status": "시행예정",
+      "inForce": false,
+      "daysUntil": 1,
+      "ministry": "고용노동부",
+      "categories": [
+        "인사노무"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-08",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "일부개정"
+        }
+      ],
+      "meta": {
+        "lsId": "003058",
+        "lsiSeq": "292561",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_019"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292561"
+      },
+      "originalTitle": "근로기준법 시행령",
+      "eventIndex": 1,
+      "eventCount": 1,
+      "sameTitlePastCount": 0,
+      "sameTitleUpcomingCount": 1,
+      "timeline": [
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "일부개정",
+          "status": "시행예정",
+          "id": "matched_2026_292561_law_019_2026-12-08_일부개정"
+        }
+      ]
+    },
+    {
       "id": "matched_2026_285375_law_015_2026-12-08_타법개정",
       "title": "기간제 및 단시간근로자 보호 등에 관한 법률",
       "summary": "기간제 및 단시간근로자 보호 등에 관한 법률의 2026년 타법개정사항",
@@ -30204,7 +31828,7 @@
       "amendmentType": "타법개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 9,
+      "daysUntil": 1,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -30251,7 +31875,7 @@
       "amendmentType": "타법개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 9,
+      "daysUntil": 1,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -30313,6 +31937,77 @@
       ]
     },
     {
+      "id": "matched_2026_292361_law_168_2026-12-08_타법개정",
+      "title": "산업안전보건법 시행령",
+      "summary": "산업안전보건법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-08",
+      "announcedDate": "2026-12-07",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "시행예정",
+      "inForce": false,
+      "daysUntil": 1,
+      "ministry": "고용노동부",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-08",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "003786",
+        "lsiSeq": "292361",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_168"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292361"
+      },
+      "originalTitle": "산업안전보건법 시행령",
+      "eventIndex": 5,
+      "eventCount": 5,
+      "sameTitlePastCount": 4,
+      "sameTitleUpcomingCount": 1,
+      "timeline": [
+        {
+          "effectiveDate": "2026-03-24",
+          "amendmentType": "타법개정",
+          "status": "현행",
+          "id": "matched_2026_284771_law_168_2026-03-24_타법개정"
+        },
+        {
+          "effectiveDate": "2026-06-26",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_263363_law_168_2026-06-26_일부개정"
+        },
+        {
+          "effectiveDate": "2026-07-28",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_288347_law_168_2026-07-28_일부개정"
+        },
+        {
+          "effectiveDate": "2026-08-01",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_288347_law_168_2026-08-01_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법개정",
+          "status": "시행예정",
+          "id": "matched_2026_292361_law_168_2026-12-08_타법개정"
+        }
+      ]
+    },
+    {
       "id": "matched_2026_285389_law_021_2026-12-08_타법개정",
       "title": "최저임금법",
       "summary": "최저임금법의 2026년 타법개정사항",
@@ -30322,7 +32017,7 @@
       "amendmentType": "타법개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 9,
+      "daysUntil": 1,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -30360,6 +32055,53 @@
       ]
     },
     {
+      "id": "matched_2026_292365_law_022_2026-12-08_타법개정",
+      "title": "최저임금법 시행령",
+      "summary": "최저임금법 시행령의 2026년 타법개정사항",
+      "effectiveDate": "2026-12-08",
+      "announcedDate": "2026-12-07",
+      "lawType": "대통령령",
+      "amendmentType": "타법개정",
+      "status": "시행예정",
+      "inForce": false,
+      "daysUntil": 1,
+      "ministry": "고용노동부",
+      "categories": [
+        "인사노무"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-08",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "타법개정"
+        }
+      ],
+      "meta": {
+        "lsId": "005247",
+        "lsiSeq": "292365",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_022"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292365"
+      },
+      "originalTitle": "최저임금법 시행령",
+      "eventIndex": 1,
+      "eventCount": 1,
+      "sameTitlePastCount": 0,
+      "sameTitleUpcomingCount": 1,
+      "timeline": [
+        {
+          "effectiveDate": "2026-12-08",
+          "amendmentType": "타법개정",
+          "status": "시행예정",
+          "id": "matched_2026_292365_law_022_2026-12-08_타법개정"
+        }
+      ]
+    },
+    {
       "id": "matched_2026_289411_law_099_2026-12-09_일부개정",
       "title": "자본시장과 금융투자업에 관한 법률",
       "summary": "자본시장과 금융투자업에 관한 법률의 2026년 일부개정사항",
@@ -30369,7 +32111,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 10,
+      "daysUntil": 2,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -30458,7 +32200,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 11,
+      "daysUntil": 3,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -30514,6 +32256,65 @@
       ]
     },
     {
+      "id": "matched_2026_292347_law_204_2026-12-10_일부개정",
+      "title": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+      "summary": "감염병의 예방 및 관리에 관한 법률 시행규칙의 2026년 일부개정사항",
+      "effectiveDate": "2026-12-10",
+      "announcedDate": "2026-12-03",
+      "lawType": "보건복지부령",
+      "amendmentType": "일부개정",
+      "status": "시행예정",
+      "inForce": false,
+      "daysUntil": 3,
+      "ministry": "보건복지부,질병관리청",
+      "categories": [
+        "안전"
+      ],
+      "amendments": [
+        {
+          "date": "2026-12-10",
+          "reason": null,
+          "mainContents": null,
+          "amendmentType": "일부개정"
+        }
+      ],
+      "meta": {
+        "lsId": "008083",
+        "lsiSeq": "292347",
+        "matchType": "100%완전일치",
+        "companyLawId": "law_204"
+      },
+      "source": {
+        "name": "국가법령정보(OpenAPI)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292347"
+      },
+      "originalTitle": "감염병의 예방 및 관리에 관한 법률 시행규칙",
+      "eventIndex": 3,
+      "eventCount": 3,
+      "sameTitlePastCount": 2,
+      "sameTitleUpcomingCount": 1,
+      "timeline": [
+        {
+          "effectiveDate": "2026-11-17",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_291925_law_204_2026-11-17_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-03",
+          "amendmentType": "일부개정",
+          "status": "현행",
+          "id": "matched_2026_292347_law_204_2026-12-03_일부개정"
+        },
+        {
+          "effectiveDate": "2026-12-10",
+          "amendmentType": "일부개정",
+          "status": "시행예정",
+          "id": "matched_2026_292347_law_204_2026-12-10_일부개정"
+        }
+      ]
+    },
+    {
       "id": "matched_2026_286771_law_018_2026-12-10_일부개정",
       "title": "근로기준법",
       "summary": "근로기준법의 2026년 일부개정사항",
@@ -30523,7 +32324,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 11,
+      "daysUntil": 3,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -30594,7 +32395,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 11,
+      "daysUntil": 3,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -30671,7 +32472,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 11,
+      "daysUntil": 3,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -30742,7 +32543,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 11,
+      "daysUntil": 3,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -30831,7 +32632,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 11,
+      "daysUntil": 3,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -30902,7 +32703,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 22,
+      "daysUntil": 14,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -30949,7 +32750,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 22,
+      "daysUntil": 14,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -30996,7 +32797,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 32,
+      "daysUntil": 24,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -31049,7 +32850,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 32,
+      "daysUntil": 24,
       "ministry": "산업통상부",
       "categories": [
         "안전"
