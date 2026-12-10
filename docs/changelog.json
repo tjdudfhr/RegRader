@@ -1,6 +1,39 @@
 {
   "entries": [
     {
+      "checkedAt": "2026-12-10T21:10:52.826661+00:00",
+      "asOf": "2026-12-11",
+      "previousCheckedAt": "2026-12-09T21:05:47.916660+00:00",
+      "totalBefore": 790,
+      "totalAfter": 790,
+      "note": null,
+      "universeBefore": {
+        "openapiCurrent": 3000,
+        "openapiFuture": 6124,
+        "openapiUpcoming": 78
+      },
+      "universeAfter": {
+        "openapiCurrent": 3002,
+        "openapiFuture": 6128,
+        "openapiUpcoming": 78
+      },
+      "added": [],
+      "removed": [],
+      "nowInForce": [],
+      "baseLawsAdded": [],
+      "addedByBase": [],
+      "admrulMerged": null,
+      "ordinMerged": null,
+      "baseLawsRenamed": [],
+      "baseLawsRemoved": [],
+      "removedByBase": [],
+      "admrulScope": null,
+      "removedByScope": [],
+      "addedByScope": [],
+      "baseLawsBefore": 254,
+      "baseLawsAfter": 254
+    },
+    {
       "checkedAt": "2026-12-09T21:05:47.916660+00:00",
       "asOf": "2026-12-10",
       "previousCheckedAt": "2026-12-08T22:08:19.442262+00:00",
@@ -16251,5 +16284,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T21:05:47.916660+00:00"
+  "updatedAt": "2026-12-10T21:10:52.826661+00:00"
 }
