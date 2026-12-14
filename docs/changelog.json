@@ -1,6 +1,57 @@
 {
   "entries": [
     {
+      "checkedAt": "2026-12-14T23:28:02.132562+00:00",
+      "asOf": "2026-12-15",
+      "previousCheckedAt": "2026-12-13T23:09:04.716044+00:00",
+      "totalBefore": 790,
+      "totalAfter": 792,
+      "note": "집계 정리",
+      "universeBefore": {
+        "openapiCurrent": 3003,
+        "openapiFuture": 6130,
+        "openapiUpcoming": 79
+      },
+      "universeAfter": {
+        "openapiCurrent": 3007,
+        "openapiFuture": 6150,
+        "openapiUpcoming": 87
+      },
+      "added": [
+        {
+          "title": "수출입물품 등에 대한 품목분류 변경고시",
+          "effectiveDate": "2026-12-14",
+          "amendmentType": "일부개정",
+          "ministry": "관세청",
+          "category": "재무회계",
+          "kind": "관세청고시",
+          "admRulSeq": "2100000288896"
+        },
+        {
+          "title": "관세법 시행령",
+          "effectiveDate": "2026-12-15",
+          "amendmentType": "타법개정",
+          "ministry": "재정경제부",
+          "category": "재무회계",
+          "lsiSeq": "292677"
+        }
+      ],
+      "removed": [],
+      "nowInForce": [],
+      "baseLawsAdded": [],
+      "addedByBase": [],
+      "admrulMerged": null,
+      "ordinMerged": null,
+      "baseLawsRenamed": [],
+      "baseLawsRemoved": [],
+      "removedByBase": [],
+      "admrulScope": null,
+      "removedByScope": [],
+      "addedByScope": [],
+      "baseLawsBefore": 254,
+      "baseLawsAfter": 254
+    },
+    {
       "checkedAt": "2026-12-13T23:09:04.716044+00:00",
       "asOf": "2026-12-14",
       "previousCheckedAt": "2026-12-12T21:10:40.616640+00:00",
@@ -16317,5 +16368,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-13T23:09:04.716044+00:00"
+  "updatedAt": "2026-12-14T23:28:02.132562+00:00"
 }
