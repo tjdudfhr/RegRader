@@ -1,6 +1,87 @@
 {
   "entries": [
     {
+      "checkedAt": "2026-12-20T00:42:31.732405+00:00",
+      "asOf": "2026-12-20",
+      "previousCheckedAt": "2026-12-14T23:28:02.132562+00:00",
+      "totalBefore": 792,
+      "totalAfter": 795,
+      "note": "집계 정리",
+      "universeBefore": {
+        "openapiCurrent": 3007,
+        "openapiFuture": 6150,
+        "openapiUpcoming": 87
+      },
+      "universeAfter": {
+        "openapiCurrent": 3027,
+        "openapiFuture": 6167,
+        "openapiUpcoming": 34
+      },
+      "added": [
+        {
+          "title": "화학물질의 유해성심사결과",
+          "effectiveDate": "2026-12-16",
+          "amendmentType": "일부개정",
+          "ministry": "화학물질안전원",
+          "category": "환경",
+          "kind": "화학물질안전원고시",
+          "admRulSeq": "2100000289652"
+        },
+        {
+          "title": "세종특별자치시 하수도 사용 조례",
+          "effectiveDate": "2026-12-17",
+          "amendmentType": "일부개정",
+          "ministry": "세종특별자치시",
+          "category": "환경",
+          "kind": "조례",
+          "org": "세종특별자치시",
+          "ordinSeq": "2196561"
+        },
+        {
+          "title": "항공위험물운송기술기준",
+          "effectiveDate": "2026-12-17",
+          "amendmentType": "일부개정",
+          "ministry": "국토교통부",
+          "category": "안전",
+          "kind": "국토교통부고시",
+          "admRulSeq": "2100000289828"
+        }
+      ],
+      "removed": [],
+      "nowInForce": [
+        {
+          "title": "유해화학물질의 규정수량에 관한 규정",
+          "effectiveDate": "2026-12-19",
+          "amendmentType": "일부개정",
+          "ministry": "화학물질안전원",
+          "category": "환경",
+          "kind": "화학물질안전원고시",
+          "admRulSeq": "2100000286916"
+        },
+        {
+          "title": "인체급성유해성물질, 인체만성유해성물질 및 생태유해성물질의 지정고시",
+          "effectiveDate": "2026-12-19",
+          "amendmentType": "일부개정",
+          "ministry": "화학물질안전원",
+          "category": "환경",
+          "kind": "화학물질안전원고시",
+          "admRulSeq": "2100000285142"
+        }
+      ],
+      "baseLawsAdded": [],
+      "addedByBase": [],
+      "admrulMerged": null,
+      "ordinMerged": null,
+      "baseLawsRenamed": [],
+      "baseLawsRemoved": [],
+      "removedByBase": [],
+      "admrulScope": null,
+      "removedByScope": [],
+      "addedByScope": [],
+      "baseLawsBefore": 254,
+      "baseLawsAfter": 254
+    },
+    {
       "checkedAt": "2026-12-14T23:28:02.132562+00:00",
       "asOf": "2026-12-15",
       "previousCheckedAt": "2026-12-13T23:09:04.716044+00:00",
@@ -16368,5 +16449,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T23:28:02.132562+00:00"
+  "updatedAt": "2026-12-20T00:42:31.732405+00:00"
 }

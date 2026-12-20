@@ -1,8 +1,8 @@
 {
   "year": 2026,
   "totalCount": 510,
-  "generatedAt": "2026-12-14T23:28:02.132562+00:00",
-  "asOf": "2026-12-15",
+  "generatedAt": "2026-12-20T00:42:31.732405+00:00",
+  "asOf": "2026-12-20",
   "stats": {
     "quarter": {
       "Q1": 175,
@@ -33,8 +33,8 @@
     "baseLaws": 254
   },
   "integrity": {
-    "checkedAt": "2026-12-14T23:28:02.132590+00:00",
-    "asOf": "2026-12-15",
+    "checkedAt": "2026-12-20T00:42:31.732441+00:00",
+    "asOf": "2026-12-20",
     "rule": "unique key = title+effectiveDate+amendmentType; match = compact(name)",
     "uniqueEvents": 510,
     "uniqueTitles": 192,
@@ -44,9 +44,9 @@
     "statusConsistentWithDate": true
   },
   "universe": {
-    "openapiCurrent": 3007,
-    "openapiFuture": 6150,
-    "openapiUpcoming": 87
+    "openapiCurrent": 3027,
+    "openapiFuture": 6167,
+    "openapiUpcoming": 34
   },
   "items": [
     {
@@ -59,7 +59,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -130,7 +130,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -207,7 +207,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -296,7 +296,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -367,7 +367,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -456,7 +456,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -515,7 +515,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -574,7 +574,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -633,7 +633,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -716,7 +716,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -775,7 +775,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -846,7 +846,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -929,7 +929,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -982,7 +982,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -1047,7 +1047,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -1106,7 +1106,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -1177,7 +1177,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -1242,7 +1242,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -1307,7 +1307,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -1354,7 +1354,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -1407,7 +1407,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1484,7 +1484,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1561,7 +1561,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1614,7 +1614,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -1715,7 +1715,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -1804,7 +1804,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -348,
+      "daysUntil": -353,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -1893,7 +1893,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -1958,7 +1958,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -2023,7 +2023,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "국토교통부",
       "categories": [
         "공정거래"
@@ -2070,7 +2070,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "국토교통부",
       "categories": [
         "공정거래"
@@ -2123,7 +2123,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -2182,7 +2182,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -2247,7 +2247,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -2306,7 +2306,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -2383,7 +2383,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -2430,7 +2430,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -2477,7 +2477,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2566,7 +2566,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2655,7 +2655,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2726,7 +2726,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2815,7 +2815,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -2874,7 +2874,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -2927,7 +2927,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -2986,7 +2986,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3045,7 +3045,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3104,7 +3104,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3163,7 +3163,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -3228,7 +3228,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -3317,7 +3317,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -3394,7 +3394,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -3447,7 +3447,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -3500,7 +3500,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3559,7 +3559,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3618,7 +3618,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -3689,7 +3689,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -3736,7 +3736,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -3819,7 +3819,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -3902,7 +3902,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -3949,7 +3949,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -3996,7 +3996,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -4043,7 +4043,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -4096,7 +4096,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -4161,7 +4161,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "행정안전부",
       "categories": [
         "안전"
@@ -4214,7 +4214,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -4267,7 +4267,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -4332,7 +4332,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -4403,7 +4403,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -4522,7 +4522,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4569,7 +4569,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4634,7 +4634,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4693,7 +4693,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -4740,7 +4740,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -4793,7 +4793,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -4840,7 +4840,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4893,7 +4893,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -4958,7 +4958,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5011,7 +5011,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5064,7 +5064,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -5141,7 +5141,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -5242,7 +5242,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -5289,7 +5289,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -5354,7 +5354,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "해양수산부",
       "categories": [
         "환경"
@@ -5401,7 +5401,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -5460,7 +5460,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -347,
+      "daysUntil": -352,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -5507,7 +5507,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -343,
+      "daysUntil": -348,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5572,7 +5572,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -343,
+      "daysUntil": -348,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5631,7 +5631,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -327,
+      "daysUntil": -332,
       "ministry": "보건복지부",
       "categories": [
         "인사노무"
@@ -5684,7 +5684,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -322,
+      "daysUntil": -327,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -5749,7 +5749,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -5808,7 +5808,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -5897,7 +5897,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -5950,7 +5950,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -6021,7 +6021,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -6074,7 +6074,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "행정안전부",
       "categories": [
         "안전"
@@ -6127,7 +6127,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -6180,7 +6180,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -6227,7 +6227,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -6280,7 +6280,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -6333,7 +6333,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6392,7 +6392,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -317,
+      "daysUntil": -322,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6463,7 +6463,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -315,
+      "daysUntil": -320,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -6552,7 +6552,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -308,
+      "daysUntil": -313,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -6611,7 +6611,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -299,
+      "daysUntil": -304,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6658,7 +6658,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -299,
+      "daysUntil": -304,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -6741,7 +6741,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -299,
+      "daysUntil": -304,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6794,7 +6794,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -295,
+      "daysUntil": -300,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -6901,7 +6901,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -6954,7 +6954,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -7001,7 +7001,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -7072,7 +7072,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7161,7 +7161,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7220,7 +7220,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7291,7 +7291,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -7356,7 +7356,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -291,
+      "daysUntil": -296,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -7403,7 +7403,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -289,
+      "daysUntil": -294,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -7468,7 +7468,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -289,
+      "daysUntil": -294,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -7521,7 +7521,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -288,
+      "daysUntil": -293,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -7568,7 +7568,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -287,
+      "daysUntil": -292,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -7615,7 +7615,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -287,
+      "daysUntil": -292,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -7674,7 +7674,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -284,
+      "daysUntil": -289,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -7733,7 +7733,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -284,
+      "daysUntil": -289,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -7822,7 +7822,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -280,
+      "daysUntil": -285,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -7881,7 +7881,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -280,
+      "daysUntil": -285,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -7928,7 +7928,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -280,
+      "daysUntil": -285,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -7975,7 +7975,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -280,
+      "daysUntil": -285,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -8022,7 +8022,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -280,
+      "daysUntil": -285,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -8105,7 +8105,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -278,
+      "daysUntil": -283,
       "ministry": "국토교통부",
       "categories": [
         "환경"
@@ -8152,7 +8152,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -273,
+      "daysUntil": -278,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -8223,7 +8223,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -273,
+      "daysUntil": -278,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -8294,7 +8294,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -273,
+      "daysUntil": -278,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -8383,7 +8383,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -273,
+      "daysUntil": -278,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -8502,7 +8502,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -271,
+      "daysUntil": -276,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8573,7 +8573,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -271,
+      "daysUntil": -276,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8644,7 +8644,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -271,
+      "daysUntil": -276,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8703,7 +8703,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -271,
+      "daysUntil": -276,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8774,7 +8774,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -271,
+      "daysUntil": -276,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -8845,7 +8845,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -270,
+      "daysUntil": -275,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -8904,7 +8904,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -270,
+      "daysUntil": -275,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -8975,7 +8975,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -270,
+      "daysUntil": -275,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9034,7 +9034,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -270,
+      "daysUntil": -275,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9093,7 +9093,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -270,
+      "daysUntil": -275,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9158,7 +9158,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -270,
+      "daysUntil": -275,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9211,7 +9211,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -270,
+      "daysUntil": -275,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -9264,7 +9264,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -9329,7 +9329,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -9376,7 +9376,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9447,7 +9447,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -9506,7 +9506,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -9559,7 +9559,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9606,7 +9606,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -9659,7 +9659,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -9730,7 +9730,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -9813,7 +9813,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -9878,7 +9878,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9931,7 +9931,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -9990,7 +9990,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10043,7 +10043,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -10162,7 +10162,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -10227,7 +10227,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10286,7 +10286,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10333,7 +10333,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10398,7 +10398,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10451,7 +10451,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10504,7 +10504,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -266,
+      "daysUntil": -271,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -10563,7 +10563,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -269,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10640,7 +10640,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -269,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10717,7 +10717,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -269,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10824,7 +10824,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -269,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10895,7 +10895,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -269,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -10966,7 +10966,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -269,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11055,7 +11055,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -264,
+      "daysUntil": -269,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11120,7 +11120,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -259,
+      "daysUntil": -264,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11209,7 +11209,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -259,
+      "daysUntil": -264,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -11268,7 +11268,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -259,
+      "daysUntil": -264,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -11339,7 +11339,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -259,
+      "daysUntil": -264,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11386,7 +11386,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -258,
+      "daysUntil": -263,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11475,7 +11475,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -258,
+      "daysUntil": -263,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11546,7 +11546,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -258,
+      "daysUntil": -263,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11635,7 +11635,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -256,
+      "daysUntil": -261,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -11724,7 +11724,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -252,
+      "daysUntil": -257,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -11807,7 +11807,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -252,
+      "daysUntil": -257,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -11872,7 +11872,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -252,
+      "daysUntil": -257,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -11919,7 +11919,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -250,
+      "daysUntil": -255,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -11972,7 +11972,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -238,
+      "daysUntil": -243,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -12031,7 +12031,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -238,
+      "daysUntil": -243,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -12084,7 +12084,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -238,
+      "daysUntil": -243,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -12149,7 +12149,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -236,
+      "daysUntil": -241,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -12250,7 +12250,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -235,
+      "daysUntil": -240,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -12327,7 +12327,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -235,
+      "daysUntil": -240,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -12404,7 +12404,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -235,
+      "daysUntil": -240,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -12505,7 +12505,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -231,
+      "daysUntil": -236,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -12588,7 +12588,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -231,
+      "daysUntil": -236,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -12707,7 +12707,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -230,
+      "daysUntil": -235,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -12772,7 +12772,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -230,
+      "daysUntil": -235,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -12843,7 +12843,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -229,
+      "daysUntil": -234,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -12896,7 +12896,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -228,
+      "daysUntil": -233,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13003,7 +13003,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -228,
+      "daysUntil": -233,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -13062,7 +13062,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -228,
+      "daysUntil": -233,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -13127,7 +13127,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -228,
+      "daysUntil": -233,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -13186,7 +13186,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -223,
+      "daysUntil": -228,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -13251,7 +13251,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -223,
+      "daysUntil": -228,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13340,7 +13340,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -223,
+      "daysUntil": -228,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13399,7 +13399,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -221,
+      "daysUntil": -226,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -13488,7 +13488,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13559,7 +13559,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13630,7 +13630,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -13707,7 +13707,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13790,7 +13790,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13879,7 +13879,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -13938,7 +13938,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -13991,7 +13991,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -14056,7 +14056,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -14103,7 +14103,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -14162,7 +14162,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -14215,7 +14215,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -14262,7 +14262,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -14315,7 +14315,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -217,
+      "daysUntil": -222,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -14374,7 +14374,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -215,
+      "daysUntil": -220,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -14421,7 +14421,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -215,
+      "daysUntil": -220,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -14468,7 +14468,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -210,
+      "daysUntil": -215,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -14533,7 +14533,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -210,
+      "daysUntil": -215,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -14592,7 +14592,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -209,
+      "daysUntil": -214,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -14645,7 +14645,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -209,
+      "daysUntil": -214,
       "ministry": "과학기술정보통신부",
       "categories": [
         "안전"
@@ -14698,7 +14698,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -203,
+      "daysUntil": -208,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -14817,7 +14817,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -203,
+      "daysUntil": -208,
       "ministry": "금융위원회",
       "categories": [
         "지배구조"
@@ -14864,7 +14864,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -203,
+      "daysUntil": -208,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -14911,7 +14911,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -206,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -14964,7 +14964,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -206,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -15017,7 +15017,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -206,
       "ministry": "지식재산처",
       "categories": [
         "정보보호"
@@ -15070,7 +15070,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -206,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -15129,7 +15129,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -206,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -15188,7 +15188,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -206,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -15241,7 +15241,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -201,
+      "daysUntil": -206,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -15288,7 +15288,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -197,
+      "daysUntil": -202,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -15365,7 +15365,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -197,
+      "daysUntil": -202,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -15436,7 +15436,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -197,
+      "daysUntil": -202,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -15519,7 +15519,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -197,
+      "daysUntil": -202,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -15620,7 +15620,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -196,
+      "daysUntil": -201,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -15679,7 +15679,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -196,
+      "daysUntil": -201,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -15762,7 +15762,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -196,
+      "daysUntil": -201,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -15845,7 +15845,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -195,
+      "daysUntil": -200,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -15922,7 +15922,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -195,
+      "daysUntil": -200,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -15999,7 +15999,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -195,
+      "daysUntil": -200,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -16058,7 +16058,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -195,
+      "daysUntil": -200,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -16111,7 +16111,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -195,
+      "daysUntil": -200,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -16164,7 +16164,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -195,
+      "daysUntil": -200,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16229,7 +16229,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -195,
+      "daysUntil": -200,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16282,7 +16282,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -189,
+      "daysUntil": -194,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -16341,7 +16341,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -189,
+      "daysUntil": -194,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16406,7 +16406,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -189,
+      "daysUntil": -194,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16477,7 +16477,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -187,
+      "daysUntil": -192,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -16524,7 +16524,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "국토교통부,기후에너지환경부",
       "categories": [
         "환경"
@@ -16571,7 +16571,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16618,7 +16618,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16671,7 +16671,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16724,7 +16724,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부,산업통상부",
       "categories": [
         "환경"
@@ -16777,7 +16777,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16830,7 +16830,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16877,7 +16877,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -16936,7 +16936,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -17025,7 +17025,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -17078,7 +17078,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -176,
+      "daysUntil": -181,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -17125,7 +17125,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -175,
+      "daysUntil": -180,
       "ministry": "국토교통부",
       "categories": [
         "공정거래"
@@ -17178,7 +17178,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -175,
+      "daysUntil": -180,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -17243,7 +17243,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -174,
+      "daysUntil": -179,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -17308,7 +17308,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -174,
+      "daysUntil": -179,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -17373,7 +17373,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -174,
+      "daysUntil": -179,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -17432,7 +17432,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -174,
+      "daysUntil": -179,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -17497,7 +17497,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -172,
+      "daysUntil": -177,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -17604,7 +17604,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -172,
+      "daysUntil": -177,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -17687,7 +17687,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -172,
+      "daysUntil": -177,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -17758,7 +17758,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -172,
+      "daysUntil": -177,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -17817,7 +17817,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -168,
+      "daysUntil": -173,
       "ministry": "국민권익위원회",
       "categories": [
         "지배구조"
@@ -17864,7 +17864,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -168,
+      "daysUntil": -173,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -17983,7 +17983,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -18054,7 +18054,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -18131,7 +18131,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -18220,7 +18220,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -18309,7 +18309,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -18362,7 +18362,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -18439,7 +18439,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -18498,7 +18498,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -18569,7 +18569,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -18628,7 +18628,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -18687,7 +18687,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -18770,7 +18770,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -18853,7 +18853,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -18912,7 +18912,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -18971,7 +18971,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19036,7 +19036,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19095,7 +19095,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -19148,7 +19148,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -19207,7 +19207,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -19272,7 +19272,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19319,7 +19319,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19366,7 +19366,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -19425,7 +19425,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -19478,7 +19478,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19555,7 +19555,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19608,7 +19608,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19709,7 +19709,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -19810,7 +19810,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -19857,7 +19857,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -19922,7 +19922,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -19969,7 +19969,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -167,
+      "daysUntil": -172,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -20028,7 +20028,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -161,
+      "daysUntil": -166,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -20105,7 +20105,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -161,
+      "daysUntil": -166,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -20176,7 +20176,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -161,
+      "daysUntil": -166,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -20241,7 +20241,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -161,
+      "daysUntil": -166,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -20306,7 +20306,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -159,
+      "daysUntil": -164,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -20377,7 +20377,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -153,
+      "daysUntil": -158,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -20484,7 +20484,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -147,
+      "daysUntil": -152,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -20543,7 +20543,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -147,
+      "daysUntil": -152,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -20596,7 +20596,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -145,
+      "daysUntil": -150,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -20655,7 +20655,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -145,
+      "daysUntil": -150,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -20714,7 +20714,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -140,
+      "daysUntil": -145,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -20785,7 +20785,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -140,
+      "daysUntil": -145,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -20856,7 +20856,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -140,
+      "daysUntil": -145,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -20975,7 +20975,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -137,
+      "daysUntil": -142,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -21046,7 +21046,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -137,
+      "daysUntil": -142,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -21117,7 +21117,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -136,
+      "daysUntil": -141,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -21188,7 +21188,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -136,
+      "daysUntil": -141,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -21271,7 +21271,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -136,
+      "daysUntil": -141,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -21342,7 +21342,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -133,
+      "daysUntil": -138,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -21431,7 +21431,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -133,
+      "daysUntil": -138,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -21550,7 +21550,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -133,
+      "daysUntil": -138,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -21615,7 +21615,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -126,
+      "daysUntil": -131,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -21704,7 +21704,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -126,
+      "daysUntil": -131,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -21757,7 +21757,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -126,
+      "daysUntil": -131,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -21822,7 +21822,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -119,
+      "daysUntil": -124,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -21869,7 +21869,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -21934,7 +21934,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22005,7 +22005,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22076,7 +22076,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22147,7 +22147,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -22206,7 +22206,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -22259,7 +22259,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -22318,7 +22318,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -22371,7 +22371,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -117,
+      "daysUntil": -122,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -22442,7 +22442,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -112,
+      "daysUntil": -117,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22501,7 +22501,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -112,
+      "daysUntil": -117,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -22566,7 +22566,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -107,
+      "daysUntil": -112,
       "ministry": "행정안전부",
       "categories": [
         "안전"
@@ -22613,7 +22613,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -105,
+      "daysUntil": -110,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -22666,7 +22666,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -98,
+      "daysUntil": -103,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -22737,7 +22737,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -98,
+      "daysUntil": -103,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -22802,7 +22802,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -96,
+      "daysUntil": -101,
       "ministry": "법무부",
       "categories": [
         "지배구조"
@@ -22861,7 +22861,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -95,
+      "daysUntil": -100,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -22908,7 +22908,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -95,
+      "daysUntil": -100,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -22973,7 +22973,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -95,
+      "daysUntil": -100,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -23056,7 +23056,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -95,
+      "daysUntil": -100,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -23139,7 +23139,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -95,
+      "daysUntil": -100,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -23204,7 +23204,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -23275,7 +23275,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -23346,7 +23346,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -23417,7 +23417,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -23494,7 +23494,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -23547,7 +23547,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23630,7 +23630,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23719,7 +23719,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -23778,7 +23778,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -23831,7 +23831,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -23890,7 +23890,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -23967,7 +23967,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24074,7 +24074,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24181,7 +24181,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24252,7 +24252,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -24311,7 +24311,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -24394,7 +24394,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -24477,7 +24477,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24530,7 +24530,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24577,7 +24577,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -24630,7 +24630,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "안전"
@@ -24683,7 +24683,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -24784,7 +24784,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24855,7 +24855,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24944,7 +24944,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -88,
+      "daysUntil": -93,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -24991,7 +24991,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -84,
+      "daysUntil": -89,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -25080,7 +25080,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -80,
+      "daysUntil": -85,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -25151,7 +25151,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -80,
+      "daysUntil": -85,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -25210,7 +25210,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -80,
+      "daysUntil": -85,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -25281,7 +25281,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -80,
+      "daysUntil": -85,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -25352,7 +25352,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -77,
+      "daysUntil": -82,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -25429,7 +25429,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -77,
+      "daysUntil": -82,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -25476,7 +25476,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -75,
+      "daysUntil": -80,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -25547,7 +25547,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -75,
+      "daysUntil": -80,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -25636,7 +25636,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -75,
+      "daysUntil": -80,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -25755,7 +25755,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -75,
+      "daysUntil": -80,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -25820,7 +25820,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -75,
+      "daysUntil": -80,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -25885,7 +25885,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -75,
+      "daysUntil": -80,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -25950,7 +25950,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -75,
+      "daysUntil": -80,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -26051,7 +26051,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -26140,7 +26140,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -26193,7 +26193,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -26264,7 +26264,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -26311,7 +26311,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -26382,7 +26382,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -26441,7 +26441,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -26500,7 +26500,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -26565,7 +26565,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -26654,7 +26654,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -26773,7 +26773,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -26832,7 +26832,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "보건복지부",
       "categories": [
         "인사노무"
@@ -26885,7 +26885,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -26950,7 +26950,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "과학기술정보통신부,방송미디어통신위원회",
       "categories": [
         "정보보호"
@@ -27015,7 +27015,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27104,7 +27104,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -74,
+      "daysUntil": -79,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -27157,7 +27157,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -70,
+      "daysUntil": -75,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -27228,7 +27228,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -70,
+      "daysUntil": -75,
       "ministry": "재정경제부",
       "categories": [
         "정보보호"
@@ -27293,7 +27293,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -27358,7 +27358,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -27429,7 +27429,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27512,7 +27512,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27601,7 +27601,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -27654,7 +27654,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -27725,7 +27725,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27772,7 +27772,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27819,7 +27819,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -68,
+      "daysUntil": -73,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -27866,7 +27866,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -63,
+      "daysUntil": -68,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -27985,7 +27985,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -62,
+      "daysUntil": -67,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -28044,7 +28044,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -57,
+      "daysUntil": -62,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -28103,7 +28103,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -57,
+      "daysUntil": -62,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -28162,7 +28162,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -56,
+      "daysUntil": -61,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -28209,7 +28209,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -54,
+      "daysUntil": -59,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -28262,7 +28262,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -54,
+      "daysUntil": -59,
       "ministry": "산업통상부",
       "categories": [
         "재무회계"
@@ -28333,7 +28333,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -49,
+      "daysUntil": -54,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -28404,7 +28404,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -42,
+      "daysUntil": -47,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28457,7 +28457,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -42,
+      "daysUntil": -47,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28510,7 +28510,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -41,
+      "daysUntil": -46,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28617,7 +28617,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -35,
+      "daysUntil": -40,
       "ministry": "개인정보보호위원회",
       "categories": [
         "정보보호"
@@ -28682,7 +28682,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -35,
+      "daysUntil": -40,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28729,7 +28729,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -35,
+      "daysUntil": -40,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -28794,7 +28794,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -35,
+      "daysUntil": -40,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -28841,7 +28841,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -35,
+      "daysUntil": -40,
       "ministry": "기획예산처,기후에너지환경부",
       "categories": [
         "환경"
@@ -28912,7 +28912,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -28965,7 +28965,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "국토교통부",
       "categories": [
         "안전"
@@ -29036,7 +29036,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29119,7 +29119,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29208,7 +29208,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29285,7 +29285,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29392,7 +29392,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29463,7 +29463,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29534,7 +29534,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29623,7 +29623,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -33,
+      "daysUntil": -38,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -29688,7 +29688,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -32,
+      "daysUntil": -37,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -29777,7 +29777,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -32,
+      "daysUntil": -37,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -29896,7 +29896,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -32,
+      "daysUntil": -37,
       "ministry": "해양수산부",
       "categories": [
         "환경"
@@ -29943,7 +29943,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -28,
+      "daysUntil": -33,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -30002,7 +30002,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -28,
+      "daysUntil": -33,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -30067,7 +30067,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -25,
+      "daysUntil": -30,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -30126,7 +30126,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -25,
+      "daysUntil": -30,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -30197,7 +30197,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -25,
+      "daysUntil": -30,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -30262,7 +30262,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -25,
+      "daysUntil": -30,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -30321,7 +30321,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -18,
+      "daysUntil": -23,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -30392,7 +30392,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -18,
+      "daysUntil": -23,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -30451,7 +30451,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -18,
+      "daysUntil": -23,
       "ministry": "고용노동부,성평등가족부",
       "categories": [
         "인사노무"
@@ -30510,7 +30510,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -18,
+      "daysUntil": -23,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -30557,7 +30557,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -18,
+      "daysUntil": -23,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -30616,7 +30616,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -30675,7 +30675,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -30722,7 +30722,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -30769,7 +30769,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -30828,7 +30828,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -30887,7 +30887,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -30940,7 +30940,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "정보보호"
@@ -30993,7 +30993,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -31046,7 +31046,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "산업통상부",
       "categories": [
         "안전"
@@ -31093,7 +31093,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -14,
+      "daysUntil": -19,
       "ministry": "공정거래위원회",
       "categories": [
         "공정거래"
@@ -31158,7 +31158,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -13,
+      "daysUntil": -18,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -31241,7 +31241,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -31300,7 +31300,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -31365,7 +31365,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -31442,7 +31442,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "중소벤처기업부",
       "categories": [
         "공정거래"
@@ -31501,7 +31501,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -31572,7 +31572,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -31655,7 +31655,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "산업통상부",
       "categories": [
         "환경"
@@ -31738,7 +31738,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -31803,7 +31803,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -12,
+      "daysUntil": -17,
       "ministry": "행정안전부",
       "categories": [
         "재무회계"
@@ -31904,7 +31904,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -11,
+      "daysUntil": -16,
       "ministry": "소방청",
       "categories": [
         "안전"
@@ -31963,7 +31963,7 @@
       "amendmentType": "타법폐지",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32016,7 +32016,7 @@
       "amendmentType": "타법폐지",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32063,7 +32063,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32134,7 +32134,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32181,7 +32181,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32228,7 +32228,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32287,7 +32287,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32334,7 +32334,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -32405,7 +32405,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -32488,7 +32488,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "안전"
@@ -32559,7 +32559,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "원자력안전위원회",
       "categories": [
         "안전"
@@ -32630,7 +32630,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32677,7 +32677,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32724,7 +32724,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -32771,7 +32771,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -7,
+      "daysUntil": -12,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -32818,7 +32818,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -6,
+      "daysUntil": -11,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -32907,7 +32907,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -6,
+      "daysUntil": -11,
       "ministry": "금융위원회",
       "categories": [
         "재무회계"
@@ -33026,7 +33026,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -33091,7 +33091,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "보건복지부,질병관리청",
       "categories": [
         "안전"
@@ -33150,7 +33150,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "고용노동부",
       "categories": [
         "인사노무"
@@ -33221,7 +33221,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -33298,7 +33298,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -33405,7 +33405,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -33476,7 +33476,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -33565,7 +33565,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -33636,7 +33636,7 @@
       "amendmentType": "일부개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": -5,
+      "daysUntil": -10,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -33695,7 +33695,7 @@
       "amendmentType": "타법개정",
       "status": "현행",
       "inForce": true,
-      "daysUntil": 0,
+      "daysUntil": -5,
       "ministry": "재정경제부",
       "categories": [
         "재무회계"
@@ -33784,7 +33784,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 6,
+      "daysUntil": 1,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -33831,7 +33831,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 6,
+      "daysUntil": 1,
       "ministry": "지식재산처",
       "categories": [
         "지식재산권"
@@ -33878,7 +33878,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 7,
+      "daysUntil": 2,
       "ministry": "기후에너지환경부",
       "categories": [
         "환경"
@@ -33985,7 +33985,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 16,
+      "daysUntil": 11,
       "ministry": "식품의약품안전처",
       "categories": [
         "안전"
@@ -34038,7 +34038,7 @@
       "amendmentType": "일부개정",
       "status": "시행예정",
       "inForce": false,
-      "daysUntil": 16,
+      "daysUntil": 11,
       "ministry": "산업통상부",
       "categories": [
         "안전"
