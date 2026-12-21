@@ -1,6 +1,56 @@
 {
   "entries": [
     {
+      "checkedAt": "2026-12-20T23:39:42.862983+00:00",
+      "asOf": "2026-12-21",
+      "previousCheckedAt": "2026-12-20T00:42:31.732405+00:00",
+      "totalBefore": 795,
+      "totalAfter": 795,
+      "note": null,
+      "universeBefore": {
+        "openapiCurrent": 3027,
+        "openapiFuture": 6167,
+        "openapiUpcoming": 34
+      },
+      "universeAfter": {
+        "openapiCurrent": 3034,
+        "openapiFuture": 6174,
+        "openapiUpcoming": 31
+      },
+      "added": [],
+      "removed": [],
+      "nowInForce": [
+        {
+          "title": "실용신안법 시행령",
+          "effectiveDate": "2026-12-21",
+          "amendmentType": "일부개정",
+          "ministry": "지식재산처",
+          "category": "지식재산권",
+          "lsiSeq": "291167"
+        },
+        {
+          "title": "특허법 시행령",
+          "effectiveDate": "2026-12-21",
+          "amendmentType": "일부개정",
+          "ministry": "지식재산처",
+          "category": "지식재산권",
+          "lsiSeq": "291085"
+        }
+      ],
+      "baseLawsAdded": [],
+      "addedByBase": [],
+      "admrulMerged": null,
+      "ordinMerged": null,
+      "baseLawsRenamed": [],
+      "baseLawsRemoved": [],
+      "removedByBase": [],
+      "admrulScope": null,
+      "removedByScope": [],
+      "addedByScope": [],
+      "baseLawsBefore": 254,
+      "baseLawsAfter": 254
+    },
+    {
       "checkedAt": "2026-12-20T00:42:31.732405+00:00",
       "asOf": "2026-12-20",
       "previousCheckedAt": "2026-12-14T23:28:02.132562+00:00",
@@ -16449,5 +16499,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-20T00:42:31.732405+00:00"
+  "updatedAt": "2026-12-20T23:39:42.862983+00:00"
 }
